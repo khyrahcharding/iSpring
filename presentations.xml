@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<presentations version="7">
+	<presentation src="C:\Mac\Home\Documents\PPE.pptx">
+		<resource src="interactions\intr1.visuals"/>
+		<resource src="interactions\intr2.visuals"/>
+		<resource src="quiz\quiz1.quiz"/>
+		<resource src="quiz\quiz2.quiz"/>
+	</presentation>
+</presentations>
